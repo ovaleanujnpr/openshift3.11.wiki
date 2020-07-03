@@ -35,11 +35,11 @@ This architecture is designed for PoC and development environments. Three nodes 
 
 For non-HA we will need a 1 x Bastion, 1 x Contrail Command, 1 x Master, Infra and 3 x Computes.
 
-![](https://github.com/ovaleanujnpr/OpenShift3.11/blob/master/images/image1.png)
+![](https://github.com/ovaleanujnpr/openshift3.11/blob/master/images/image1.png)
 
 For a HA cluster, we will need a 1 x Bastion,  1 x Contrail Command, 1 x Load Balancer, 3 x Masters, 3 x Infra and 3 Computes
 
-![](https://github.com/ovaleanujnpr/OpenShift3.11/blob/master/images/image2.png)
+![](https://github.com/ovaleanujnpr/openshift3.11/blob/master/images/image2.png)
 
 ### The recommended system requirements
 
@@ -115,11 +115,11 @@ For a HA cluster, we will need a 1 x Bastion,  1 x Contrail Command, 1 x Load Ba
 This architecture is designed for small production environments. It consists of six nodes - three hyperconverged nodes and three application nodes. Three OpenShift Application (compute) nodes are physical machines without a VM-hypervisor.
 
 
-![](https://github.com/ovaleanujnpr/OpenShift3.11/blob/master/images/image3.png)
+![](https://github.com/ovaleanujnpr/openshift3.11/blob/master/images/image3.png)
 
 
 
-![](https://github.com/ovaleanujnpr/OpenShift3.11/blob/master/images/image4.png)
+![](https://github.com/ovaleanujnpr/openshift3.11/blob/master/images/image4.png)
 
 
 ### The recommended system requirements
@@ -197,10 +197,10 @@ This architecture is designed for small production environments. It consists of 
 
 This architecture is suitable for high-availability production environments. It consists of 15 nodes—three hyper-converged infrastructure nodes and 12 application nodes. The architecture is the same like a medium cluster with an increased Application Nodes to 12 bare metal servers.
 
-![](https://github.com/ovaleanujnpr/OpenShift3.11/blob/master/images/image3.png)
+![](https://github.com/ovaleanujnpr/openshift3.11/blob/master/images/image3.png)
 
 
-![](https://github.com/ovaleanujnpr/OpenShift3.11/blob/master/images/image5.png)
+![](https://github.com/ovaleanujnpr/openshift3.11/blob/master/images/image5.png)
 
 ### The recommended system requirements
 
@@ -280,7 +280,7 @@ The Red Hat OpenShift Container Platform 3.11 is managed by the Kubernetes* cont
 The integration between OpenShift and Contrail is based on the integration Contrail has with Kubernetes.
 
 
-![](https://github.com/ovaleanujnpr/OpenShift3.11/blob/master/images/image6.png)
+![](https://github.com/ovaleanujnpr/openshift3.11/blob/master/images/image6.png)
 
 
 On Red Hat OpenShift Container Platform the Master Nodes comprise services like the api server, proxy, etcd and others. On the Infrastructure Nodes is where all the Contrail pods are installed and running, while on the Compute Nodes (Workers) the Applications are deployed.
@@ -499,7 +499,7 @@ openshift-web-console webconsole-7f7f679596-sl9nq                    1/1       R
     https://<infra_hostname>:8143
 ```
 
-![](https://github.com/ovaleanujnpr/OpenShift3.11/blob/master/images/image7.png)
+![](https://github.com/ovaleanujnpr/openshift3.11/blob/master/images/image7.png)
 
 
 ## Importing the OpenShift cluster in Contrail Command
@@ -522,7 +522,7 @@ Access the Contrail Command web console
 ```
 
 
-![](https://github.com/ovaleanujnpr/OpenShift3.11/blob/master/images/image8.png)
+![](https://github.com/ovaleanujnpr/openshift3.11/blob/master/images/image8.png)
 
 
 ## Uninstall the cluster
@@ -556,7 +556,7 @@ The OpenShift Web Console is the web interface of an OpenShift cluster. Use the 
   The Service Catalog appears, as shown in the following figure
 
 
-![](https://github.com/ovaleanujnpr/OpenShift3.11/blob/master/images/image9.png)
+![](https://github.com/ovaleanujnpr/openshift3.11/blob/master/images/image9.png)
 
 
   You can use the Service Catalog to easily download and deploy applications, create a new project, and view the infrastructure.
@@ -569,12 +569,12 @@ The following page appears.
 
 
 
-![](https://github.com/ovaleanujnpr/OpenShift3.11/blob/master/images/image10.png)
+![](https://github.com/ovaleanujnpr/openshift3.11/blob/master/images/image10.png)
 
 
 
 
-![](https://github.com/ovaleanujnpr/OpenShift3.11/blob/master/images/image11.png)
+![](https://github.com/ovaleanujnpr/openshift3.11/blob/master/images/image11.png)
 
 
 3. In the upper left of the Web Console, next to OPENSHIFT CONTAINER PLATFORM, select Cluster Console from the drop-down menu.
@@ -584,7 +584,7 @@ The following page appears.
 
 
 
-![](https://github.com/ovaleanujnpr/OpenShift3.11/blob/master/images/image12.png)
+![](https://github.com/ovaleanujnpr/openshift3.11/blob/master/images/image12.png)
 
 
 5. Return to the OpenShift Cluster Console and, from the left navigation bar, select **Storage > Storage Classes**.
@@ -597,7 +597,7 @@ The following page appears.
 
 
 
-![](https://github.com/ovaleanujnpr/OpenShift3.11/blob/master/images/image13.png)
+![](https://github.com/ovaleanujnpr/openshift3.11/blob/master/images/image13.png)
 
 
 6. In the left navigation bar of the Cluster Console, select **Networking > Routes** to view the OpenShift service routes.
@@ -610,7 +610,7 @@ The following page appears.
 
 
 
-![](https://github.com/ovaleanujnpr/OpenShift3.11/blob/master/images/image14.png)
+![](https://github.com/ovaleanujnpr/openshift3.11/blob/master/images/image14.png)
 
 
 7. Select **Monitoring > Metrics > Log in with OpenShift** to log in to Prometheus.
@@ -625,7 +625,7 @@ The following page appears.
 
 
 
-![](https://github.com/ovaleanujnpr/OpenShift3.11/blob/master/images/image15.png)
+![](https://github.com/ovaleanujnpr/openshift3.11/blob/master/images/image15.png)
 
 
 8. Click** Allow Selected permissions.**
@@ -634,7 +634,7 @@ The following page appears.
 
 
 
-![](https://github.com/ovaleanujnpr/OpenShift3.11/blob/master/images/image16.png)
+![](https://github.com/ovaleanujnpr/openshift3.11/blob/master/images/image16.png)
 
 
 
@@ -648,7 +648,7 @@ The following page appears.
 
 
 
-![](https://github.com/ovaleanujnpr/OpenShift3.11/blob/master/images/image17.png)
+![](https://github.com/ovaleanujnpr/openshift3.11/blob/master/images/image17.png)
 
 
 9. Return to the Prometheus page and Click the** Alerts** link beneath **Altermanager**.
@@ -656,7 +656,7 @@ The following page appears.
     The Alerts page appears, as shown in the following figure. The DEADMansSwitch test is a default method to validate that the alerts are working.
 
 
-![](https://github.com/ovaleanujnpr/OpenShift3.11/blob/master/images/image18.png)
+![](https://github.com/ovaleanujnpr/openshift3.11/blob/master/images/image18.png)
 
 
 ## Validating OpenShift operation
@@ -675,7 +675,7 @@ Launch **Ruby** application
 
 
 
-![](https://github.com/ovaleanujnpr/OpenShift3.11/blob/master/images/image19.png)
+![](https://github.com/ovaleanujnpr/openshift3.11/blob/master/images/image19.png)
 
 
 Configuration:
@@ -689,14 +689,14 @@ Configuration:
 Hit **Create** once you have configured the parameters
 
 
-![](https://github.com/ovaleanujnpr/OpenShift3.11/blob/master/images/image20.png)
+![](https://github.com/ovaleanujnpr/openshift3.11/blob/master/images/image20.png)
 
 
 
 
 2. Monitor the build process
 
-![](https://github.com/ovaleanujnpr/OpenShift3.11/blob/master/images/image21.png)
+![](https://github.com/ovaleanujnpr/openshift3.11/blob/master/images/image21.png)
 
 The build process did the following:
 
@@ -711,12 +711,12 @@ The build process did the following:
    3. To open the application, click on the app link in right corner [http://ruby-app-demo-build.svl.lab](http://ruby-app-demo-build.svl.lab/)
 
 
-![](https://github.com/ovaleanujnpr/OpenShift3.11/blob/master/images/image22.png)
+![](https://github.com/ovaleanujnpr/openshift3.11/blob/master/images/image22.png)
 
 
 4. To check the build details go to _OpenShift Dashboard > Builds > Builds_
 
-![](https://github.com/ovaleanujnpr/OpenShift3.11/blob/master/images/image23.png)
+![](https://github.com/ovaleanujnpr/openshift3.11/blob/master/images/image23.png)
 
 
 5. There are containers responsible for deploying the app and they terminate after finishing their task
@@ -724,24 +724,24 @@ The build process did the following:
 To view the running pods, go to _OpenShift Dashboard > Applications > Pods_
 
 
-![](https://github.com/ovaleanujnpr/OpenShift3.11/blob/master/images/image24.png)
+![](https://github.com/ovaleanujnpr/openshift3.11/blob/master/images/image24.png)
 
 
 6. To view the service (logical load balancer) routing traffic to backend pods,  go to _OpenShift Dashboard > Applications > Services_
 
 
-![](https://github.com/ovaleanujnpr/OpenShift3.11/blob/master/images/image25.png)
+![](https://github.com/ovaleanujnpr/openshift3.11/blob/master/images/image25.png)
 
 7. Go to _Contrail UI > Configure > Networking > Ports_ to view all the IP address’s assigned to the pods and services
 
 
-![](https://github.com/ovaleanujnpr/OpenShift3.11/blob/master/images/image26.png)
+![](https://github.com/ovaleanujnpr/openshift3.11/blob/master/images/image26.png)
 
 
 8. To view services (load balancers) go to _Contrail UI > Configure > Networking > Load Balancing_
 
 
-![](https://github.com/ovaleanujnpr/OpenShift3.11/blob/master/images/image27.png)
+![](https://github.com/ovaleanujnpr/openshift3.11/blob/master/images/image27.png)
 
 
 9. The same output we can get from the cli
@@ -786,52 +786,52 @@ route.route.openshift.io/ruby-app   ruby-app-demo-build.svl.lab             ruby
 1. Login to the OpenShift dashboard and **create** a new project, **demo-ingress.**
 
 
-![](https://github.com/ovaleanujnpr/OpenShift3.11/blob/master/images/image28.png)
+![](https://github.com/ovaleanujnpr/openshift3.11/blob/master/images/image28.png)
 
 
 2. **Launch** the deployments in the demo-ingress project using _Import YAML/JSON_. There will be two deployments,  webapp-dev and webapp-qa.
 
 
-![](https://github.com/ovaleanujnpr/OpenShift3.11/blob/master/images/image29.png)
+![](https://github.com/ovaleanujnpr/openshift3.11/blob/master/images/image29.png)
 
 
   Those deployments will have 6 pods each. Go to _OpenShift Dashboard > Applications > Pods_ to check the pods. The yaml for the deployments are [here](https://github.com/ovaleanujnpr/OpenShift4.x/tree/master/openshift-lab).
 
 
-![](https://github.com/ovaleanujnpr/OpenShift3.11/blob/master/images/image30.png)
+![](https://github.com/ovaleanujnpr/openshift3.11/blob/master/images/image30.png)
 
 
 3. As we did with the deployments, we need to **launch** the services. Services are logical entities that load balance (L4) the input request to the backend pods. All the service specs are located [here](https://github.com/ovaleanujnpr/OpenShift4.x/tree/master/openshift-lab). Copy paste the service YAML into the OpenShift window and press **Create**.
 
     This will create two different services, **webapp-dev-svc** and **webapp-qa-svc**.
 
-![](https://github.com/ovaleanujnpr/OpenShift3.11/blob/master/images/image31.png)
+![](https://github.com/ovaleanujnpr/openshift3.11/blob/master/images/image31.png)
 
 
 Check in _OpenShift Dashboard > Applications > Services_ if services came up well
 
 
-![](https://github.com/ovaleanujnpr/OpenShift3.11/blob/master/images/image32.png)
+![](https://github.com/ovaleanujnpr/openshift3.11/blob/master/images/image32.png)
 
 
 4. Now we will lunch the ingress controller in the same way. Ingress are logical entities that load balance (L7) the input request to the backend services. All ingress specs are located [here](https://github.com/ovaleanujnpr/contrail-openshift-dev/tree/mainbranch/openshift-lab). Copy-paste the YAML files in the same way as before.
 
     Two different ingress controllers will be created: “fanout-ingress” & “name-based-ingress”
 
-![](https://github.com/ovaleanujnpr/OpenShift3.11/blob/master/images/image33.png)
+![](https://github.com/ovaleanujnpr/openshift3.11/blob/master/images/image33.png)
 
-![](https://github.com/ovaleanujnpr/OpenShift3.11/blob/master/images/image34.png)
+![](https://github.com/ovaleanujnpr/openshift3.11/blob/master/images/image34.png)
 
 Go to _OpenShift Dashboard > Applications> Routes_ to check on them
 
 
-![](https://github.com/ovaleanujnpr/OpenShift3.11/blob/master/images/image35.png)
+![](https://github.com/ovaleanujnpr/openshift3.11/blob/master/images/image35.png)
 
 
 5. Now **verify** if we can access the application using the ingress IP address. Get the ingress’s IP address from Contrail UI. Go to Configure > Networking > Load Balancing (demo-ingress namespace)
 
 
-![](https://github.com/ovaleanujnpr/OpenShift3.11/blob/master/images/image36.png)
+![](https://github.com/ovaleanujnpr/openshift3.11/blob/master/images/image36.png)
 
 
 Create a ssh tunnel from a node to localhost.
@@ -848,9 +848,9 @@ Go to localhost:10101/dev to be served by webapp-dev service/pods
 
 Go to localhost:10101/qa to be served by webapp-qa service/pods
 
-![](https://github.com/ovaleanujnpr/OpenShift3.11/blob/master/images/image37.png)
+![](https://github.com/ovaleanujnpr/openshift3.11/blob/master/images/image37.png)
 
-![](https://github.com/ovaleanujnpr/OpenShift3.11/blob/master/images/image38.png)
+![](https://github.com/ovaleanujnpr/openshift3.11/blob/master/images/image38.png)
 
 For **named-based **ingress type, pass the configured hostname in the HTTP request
 
@@ -864,7 +864,7 @@ Create a ssh tunnel, but on a different port for named-ingress IP.
 
 The application should be available at **localhost:10102**. Pass the **host=qa.com** info into the HTTP header and verify that the application is served by **qa** service
 
-![](https://github.com/ovaleanujnpr/OpenShift3.11/blob/master/images/image39.png)
+![](https://github.com/ovaleanujnpr/openshift3.11/blob/master/images/image39.png)
 
 
 The same for **dev** service.
@@ -876,13 +876,13 @@ The same for **dev** service.
 
 
 
-![](https://github.com/ovaleanujnpr/OpenShift3.11/blob/master/images/image40.png)
+![](https://github.com/ovaleanujnpr/openshift3.11/blob/master/images/image40.png)
 
 
 Choose a deployment and click the arrows to scale up/down. Verify the ECMP load balancing is now across the scaled-up pods (Eg 8 as opposed to 3 before)
 
 
-![](https://github.com/ovaleanujnpr/OpenShift3.11/blob/master/images/image41.png)
+![](https://github.com/ovaleanujnpr/openshift3.11/blob/master/images/image41.png)
 
 
 ## Uninstall the cluster
@@ -903,13 +903,13 @@ Remove OpenShift along with the Contrail
 # ansible-playbook -i inventory/ose-install  /usr/share/ansible/openshift-ansible/playbooks/adhoc/uninstall.yml
 ```
 
-Run [contrail_clean.sh](https://github.com/ovaleanujnpr/OpenShift3.11/blob/master/files/contrail_clean) script all cluster nodes to delete vhost0 interface and remaining Contrail directories.
+Run [contrail_clean.sh](https://github.com/ovaleanujnpr/openshift3.11/blob/master/files/contrail_clean) script all cluster nodes to delete vhost0 interface and remaining Contrail directories.
 
 
 ## APPENDIX
 
 
-#### [ose-install sample for non-HA environment](https://github.com/ovaleanujnpr/OpenShift3.11/blob/master/files/ose-install_non_ha)
+#### [ose-install sample for non-HA environment](https://github.com/ovaleanujnpr/openshift3.11/blob/master/files/ose-install_non_ha)
 
 
 ```
@@ -1123,7 +1123,7 @@ ocp-node3-alliances.local glusterfs_zone=3 glusterfs_devices='["/dev/vdb"]'
 
 
 
-#### [ose-install sample for HA environment](https://github.com/ovaleanujnpr/OpenShift3.11/blob/master/files/ose-install_ha)
+#### [ose-install sample for HA environment](https://github.com/ovaleanujnpr/openshift3.11/blob/master/files/ose-install_ha)
 
 
 ```
@@ -1298,7 +1298,7 @@ ocp-infra3.local glusterfs_zone=3 glusterfs_devices='["/dev/vdb"]'
 
 
 
-#### [command_servers.yaml sample](https://github.com/ovaleanujnpr/OpenShift3.11/blob/master/files/command_servers.yaml)
+#### [command_servers.yaml sample](https://github.com/ovaleanujnpr/openshift3.11/blob/master/files/command_servers.yaml)
 
 
 ```
@@ -1362,7 +1362,7 @@ command_servers:
 
 
 
-#### [contrail_clean.sh script](https://github.com/ovaleanujnpr/OpenShift3.11/blob/master/files/contrail_clean)
+#### [contrail_clean.sh script](https://github.com/ovaleanujnpr/openshift3.11/blob/master/files/contrail_clean)
 
 
 ```
